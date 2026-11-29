@@ -60,7 +60,7 @@ export default function Resume() {
         <section className="resume-projects">
           <div className="resume-section-head"><div><span className="resume-label">05 / SELECTED WORK</span><h2>Projects.</h2></div><a href="/#projects"><ExternalLink size={15}/> View portfolio</a></div>
           <div className="resume-project-grid">
-            <article><span>01</span><div><h3>AI Knowledge Base</h3><p>AI-powered workspace for documents, conversations and knowledge workflows.</p><small>React · Node.js · MongoDB · AI</small></div></article>
+            <article><span>01</span><div><h3>DocuMind_AI</h3><p>AI-powered workspace for documents, conversations and knowledge workflows.</p><small>React · Node.js · MongoDB · AI</small></div></article>
             <article><span>02</span><div><h3>ShopPilot</h3><p>Retail management platform with inventory, sales, customers and analytics.</p><small>React · Node.js · Express · MongoDB</small></div></article>
             <article><span>03</span><div><h3>Resume ATS Roadmap</h3><p>Resume analysis concept that turns feedback into a structured improvement roadmap.</p><small>React · Node.js · MongoDB · AI</small></div></article>
             <article><span>04</span><div><h3>Atelier</h3><p>Premium e-commerce experience with curated collections and order flows.</p><small>React · Node.js · Express · MongoDB</small></div></article>

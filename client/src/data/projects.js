@@ -11,12 +11,12 @@ export const projects = [
   },
   {
     number: "02",
-    title: "AI Knowledge Base",
+    title: "DocuMind_AI",
     type: "AI workspace / Full-stack",
     description: "A document-driven AI workspace for uploads, conversations and grounded knowledge workflows.",
     stack: ["React", "Node.js", "MongoDB", "AI APIs"],
     image: "/projects/ai-knowledge-base.png",
-    live: "https://ai-knowledge-base-bydt.vercel.app/",
+    live: "https://documindai-bydt.vercel.app/",
     github: "https://github.com/himanshukaloni",
   },
   {

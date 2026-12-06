@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+
+:root {
+  --bg: #090909;
+  --silver: #d4d7dc;
+  --champagne: #d9c9a3;
+  --muted: #a8abb1;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: #fff;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-overlay {
+  container-type: inline-size;
+}
+
+.silver-btn {
+  background: #000;
+  border: 1px solid rgba(212, 215, 220, 0.55);
+  color: #fff;
+  transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+.silver-btn:hover {
+  border-color: var(--silver);
+  background: #121212;
+  box-shadow: 0 0 18px rgba(217, 201, 163, 0.18);
+}
+.silver-btn:focus-visible,
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--silver);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keeps overlay text readable over the shimmering foil */
+.legible {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 10px rgba(0, 0, 0, 0.8);
+}

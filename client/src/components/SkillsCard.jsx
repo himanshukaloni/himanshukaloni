@@ -1,9 +1,8 @@
-import { FaCss3Alt, FaGitAlt, FaGithub, FaHtml5, FaJava, FaJs, FaNodeJs, FaReact } from 'react-icons/fa';
-import { SiExpress, SiMongodb, SiMysql, SiTailwindcss } from 'react-icons/si';
+import { FaCss3Alt, FaDocker, FaGitAlt, FaGithub, FaHtml5, FaJava, FaJs, FaNodeJs, FaReact } from 'react-icons/fa';
+import { SiExpress, SiMongodb, SiMysql, SiPostman, SiRedis, SiTailwindcss } from 'react-icons/si';
 import { Network, Webhook } from 'lucide-react';
 import { skillGroups } from '../data/portfolioData';
 
-// Official-style brand colors for each technology
 const ICONS = {
   react: [FaReact, '#61DAFB'],
   javascript: [FaJs, '#F7DF1E'],
@@ -18,7 +17,10 @@ const ICONS = {
   java: [FaJava, '#F89820'],
   dsa: [Network, '#E8D9B0'],
   git: [FaGitAlt, '#F05032'],
-  github: [FaGithub, '#FFFFFF']
+  github: [FaGithub, '#FFFFFF'],
+  postman: [SiPostman, '#FF6C37'],
+  redis: [SiRedis, '#E8574C'],
+  docker: [FaDocker, '#2496ED']
 };
 
 export default function SkillsCard() {

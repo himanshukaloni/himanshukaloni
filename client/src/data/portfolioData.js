@@ -11,7 +11,6 @@ export const profile = {
   resume: { href: '/resume.pdf', fileName: 'Himanshu_Kaloni_Resume.pdf' }
 };
 
-// `icon` keys are mapped to icons in SkillsCard.jsx
 export const skillGroups = [
   {
     title: 'Frontend',
@@ -28,14 +27,16 @@ export const skillGroups = [
     items: [
       { label: 'Node.js', icon: 'node' },
       { label: 'Express.js', icon: 'express' },
-      { label: 'REST APIs', icon: 'api' }
+      { label: 'REST APIs', icon: 'api' },
+      { label: 'Postman', icon: 'postman' }
     ]
   },
   {
     title: 'Database',
     items: [
       { label: 'MongoDB', icon: 'mongodb' },
-      { label: 'MySQL', icon: 'mysql' }
+      { label: 'MySQL', icon: 'mysql' },
+      { label: 'Redis', icon: 'redis' }
     ]
   },
   {
@@ -44,7 +45,8 @@ export const skillGroups = [
       { label: 'Java', icon: 'java' },
       { label: 'DSA', full: 'Data Structures and Algorithms', icon: 'dsa' },
       { label: 'Git', icon: 'git' },
-      { label: 'GitHub', icon: 'github' }
+      { label: 'GitHub', icon: 'github' },
+      { label: 'Docker', icon: 'docker' }
     ]
   }
 ];

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createCardArt } from './cardArt';
 
-// Builds the artwork for every card once, so switching cards is instant.
+
 export default function useCardArt(specs) {
   const [arts, setArts] = useState(null);
 

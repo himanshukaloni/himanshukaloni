@@ -1,5 +1,4 @@
-// Draws the artwork for each card (frame, texture, optional photo) onto a canvas.
-// HoloCard receives this as its `image`, so the real foil/glare shader runs on top of it.
+
 const W = 630;
 const H = 880;
 

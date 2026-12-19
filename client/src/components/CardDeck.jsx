@@ -47,8 +47,7 @@ function useCardWidth() {
   return width;
 }
 
-// One holographic face: the real HoloCard (foil, glare, tilt) plus an HTML text layer
-// that follows the same pointer with a matching tilt so text feels attached to the card.
+
 function Face({ card, art, width, reduce, onNext, onPrev }) {
   const rx = useSpring(useMotionValue(0), { stiffness: 150, damping: 16 });
   const ry = useSpring(useMotionValue(0), { stiffness: 150, damping: 16 });

@@ -1,4 +1,3 @@
-// All portfolio content lives here. Edit this file, not the components.
 
 export const profile = {
   name: 'Himanshu Kaloni',
@@ -53,9 +52,7 @@ export const skillGroups = [
 
 const GITHUB_PROFILE = 'https://github.com/himanshukaloni';
 
-// Put each repository's real URL in `github`, and a deployed URL in `live`.
-// Until then GitHub buttons open your GitHub profile. `showLive: true` keeps a Live Demo button visible;
-// it is greyed out until `live` has a real URL, then it opens that URL.
+
 export const projects = [
   {
     name: 'DocuMind_AI',

@@ -33,7 +33,7 @@ I like combining **clean interfaces, useful functionality and practical engineer
 
 ### What I Enjoy
 
-- 🚀 Building real-world web applications
+- 🚀 Building real-world FULL STACK web applications
 - ⚛️ Creating modern and interactive interfaces
 - 🛠️ Developing complete application workflows
 - 🗄️ Working with databases and APIs

@@ -73,12 +73,13 @@ export const projects = [
     live: 'https://shoppilot-11ey.vercel.app/'
   },
   {
-    name: 'ATS Resume Score & Roadmap',
+    name: 'ReadyHire',
     stack: 'MERN Stack',
     description: 'Analyses a resume and builds an improvement roadmap.',
     tags: ['React', 'Express', 'MongoDB'],
     github: GITHUB_PROFILE,
-    live: ''
+    showLive: true,
+    live: 'https://readyhire-pied.vercel.app/'
   }
 ];
 
